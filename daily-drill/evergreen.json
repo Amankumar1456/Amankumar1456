@@ -1,0 +1,229 @@
+{
+ "patterns": [
+  "support deflection",
+  "document extraction with confidence and review",
+  "hybrid RAG",
+  "triage and route",
+  "human-in-the-loop",
+  "agent with guardrails",
+  "evals and observability",
+  "workflow automation",
+  "rules vs LLM",
+  "voice agent"
+ ],
+ "explain_prompts": [
+  "symptom vs root cause",
+  "trade-offs between two options",
+  "scoping a two-week pilot",
+  "estimating or pricing the work",
+  "handling a client objection"
+ ],
+ "mental_models": [
+  [
+   "Second-order effects",
+   "https://fs.blog/second-order-thinking/"
+  ],
+  [
+   "Pareto principle",
+   "https://en.wikipedia.org/wiki/Pareto_principle"
+  ],
+  [
+   "Opportunity cost",
+   "https://en.wikipedia.org/wiki/Opportunity_cost"
+  ],
+  [
+   "Inversion",
+   "https://fs.blog/inversion/"
+  ],
+  [
+   "Survivorship bias",
+   "https://en.wikipedia.org/wiki/Survivorship_bias"
+  ],
+  [
+   "Regression to the mean",
+   "https://en.wikipedia.org/wiki/Regression_toward_the_mean"
+  ],
+  [
+   "Amdahl's law",
+   "https://en.wikipedia.org/wiki/Amdahl%27s_law"
+  ],
+  [
+   "Little's law",
+   "https://en.wikipedia.org/wiki/Little%27s_law"
+  ],
+  [
+   "Conway's law",
+   "https://en.wikipedia.org/wiki/Conway%27s_law"
+  ],
+  [
+   "Hanlon's razor",
+   "https://en.wikipedia.org/wiki/Hanlon%27s_razor"
+  ],
+  [
+   "Occam's razor",
+   "https://en.wikipedia.org/wiki/Occam%27s_razor"
+  ],
+  [
+   "Margin of safety",
+   "https://fs.blog/margin-of-safety/"
+  ],
+  [
+   "Map is not the territory",
+   "https://fs.blog/map-and-territory/"
+  ],
+  [
+   "Simpson's paradox",
+   "https://en.wikipedia.org/wiki/Simpson%27s_paradox"
+  ],
+  [
+   "Diminishing returns",
+   "https://en.wikipedia.org/wiki/Diminishing_returns"
+  ],
+  [
+   "Hofstadter's law and the planning fallacy",
+   "https://en.wikipedia.org/wiki/Planning_fallacy"
+  ],
+  [
+   "Lindy effect",
+   "https://en.wikipedia.org/wiki/Lindy_effect"
+  ],
+  [
+   "Theory of constraints",
+   "https://en.wikipedia.org/wiki/Theory_of_constraints"
+  ],
+  [
+   "Goodhart's law",
+   "https://en.wikipedia.org/wiki/Goodhart%27s_law"
+  ],
+  [
+   "Base rates",
+   "https://en.wikipedia.org/wiki/Base_rate_fallacy"
+  ],
+  [
+   "Sunk cost",
+   "https://en.wikipedia.org/wiki/Sunk_cost"
+  ],
+  [
+   "Chesterton's fence",
+   "https://fs.blog/chestertons-fence/"
+  ],
+  [
+   "Fermi estimation",
+   "https://en.wikipedia.org/wiki/Fermi_problem"
+  ],
+  [
+   "Cobra effect",
+   "https://en.wikipedia.org/wiki/Perverse_incentive"
+  ]
+ ],
+ "how_it_works": [
+  [
+   "TLS handshake",
+   "https://www.cloudflare.com/learning/ssl/what-happens-in-a-tls-handshake/"
+  ],
+  [
+   "Message queues and at-least-once delivery",
+   "https://en.wikipedia.org/wiki/Message_queue"
+  ],
+  [
+   "Transaction isolation levels",
+   "https://en.wikipedia.org/wiki/Isolation_(database_systems)"
+  ],
+  [
+   "CAP theorem",
+   "https://en.wikipedia.org/wiki/CAP_theorem"
+  ],
+  [
+   "Rate limiting: token bucket",
+   "https://en.wikipedia.org/wiki/Token_bucket"
+  ],
+  [
+   "OAuth 2.0 authorization code flow",
+   "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Authentication"
+  ],
+  [
+   "Password hashing and salts",
+   "https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html"
+  ],
+  [
+   "How tokenizers split text",
+   "https://huggingface.co/docs/transformers/tokenizer_summary"
+  ],
+  [
+   "Attention in transformers",
+   "https://jalammar.github.io/illustrated-transformer/"
+  ],
+  [
+   "Embeddings and cosine similarity",
+   "https://en.wikipedia.org/wiki/Cosine_similarity"
+  ],
+  [
+   "Consistent hashing",
+   "https://en.wikipedia.org/wiki/Consistent_hashing"
+  ],
+  [
+   "Load balancers",
+   "https://www.cloudflare.com/learning/performance/what-is-load-balancing/"
+  ],
+  [
+   "CDNs",
+   "https://www.cloudflare.com/learning/cdn/what-is-a-cdn/"
+  ],
+  [
+   "Garbage collection in the JVM",
+   "https://docs.oracle.com/en/java/javase/21/gctuning/introduction-garbage-collection-tuning.html"
+  ],
+  [
+   "Database connection pooling",
+   "https://en.wikipedia.org/wiki/Connection_pool"
+  ],
+  [
+   "Event sourcing",
+   "https://martinfowler.com/eaaDev/EventSourcing.html"
+  ],
+  [
+   "Feature flags",
+   "https://martinfowler.com/articles/feature-toggles.html"
+  ],
+  [
+   "Blue-green deployment",
+   "https://martinfowler.com/bliki/BlueGreenDeployment.html"
+  ],
+  [
+   "Distributed locks and fencing tokens",
+   "https://martin.kleppmann.com/2016/02/08/how-to-do-distributed-locking.html"
+  ],
+  [
+   "Unit economics of SaaS",
+   "https://en.wikipedia.org/wiki/Unit_economics"
+  ],
+  [
+   "SQL injection and parameterised queries",
+   "https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html"
+  ],
+  [
+   "Prompt injection",
+   "https://owasp.org/www-project-top-10-for-large-language-model-applications/"
+  ],
+  [
+   "HTTP caching and ETags",
+   "https://developer.mozilla.org/en-US/docs/Web/HTTP/Guides/Caching"
+  ],
+  [
+   "DNS resolution",
+   "https://www.cloudflare.com/learning/dns/what-is-dns/"
+  ],
+  [
+   "Idempotency keys",
+   "https://stripe.com/docs/api/idempotent_requests"
+  ],
+  [
+   "Database indexes (B-trees)",
+   "https://use-the-index-luke.com/sql/anatomy"
+  ],
+  [
+   "Circuit breaker",
+   "https://martinfowler.com/bliki/CircuitBreaker.html"
+  ]
+ ]
+}
