@@ -17,7 +17,7 @@ For 4.5 years at Sapiens (Bengaluru) I've built and run **Life & Pension insuran
 | Project | What it is | Status |
 |---|---|---|
 | [**SetuHaul**](https://github.com/Amankumar1456/SetuHaul) | LangGraph agent (Llama 3.3 70B via OpenRouter) that rebooks delayed trucks into warehouse dock slots. The LLM converses; deterministic code allocates. Atomic Redis `SET NX EX` holds stop double-booking. | Concurrency tests written; end-to-end eval not yet measured |
-| [**biomedical-hybrid-rag**](https://github.com/Amankumar1456/biomedical-hybrid-rag) | Hybrid retrieval (BM25 + FAISS + reciprocal rank fusion) over 40K biomedical passages, with citations validated in code and a 100-query eval harness. | Eval re-run in progress after fixing an index-coverage bug |
+| [**biomedical-hybrid-rag**](https://github.com/Amankumar1456/biomedical-hybrid-rag) | Hybrid retrieval (BM25 + FAISS + reciprocal rank fusion) over 40K biomedical passages, with citations validated in code and an offline eval harness (Recall@K, MRR, nDCG). | Eval re-run in progress after fixing an index-coverage bug |
 | [**Spotigo**](https://github.com/Amankumar1456/Spotigoo) | WebMCP hackathon build: civic-issue reporting that AI agents can operate through 10 in-browser tools, with explicit human confirmation before anything is submitted. | Hackathon submission |
 
 ## Stack
