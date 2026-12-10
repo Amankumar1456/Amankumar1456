@@ -1,8 +1,16 @@
 # Aman Kumar
 
-**Forward Deployed / Applied AI Engineer · Java/Spring Boot · LangGraph · RAG**
+**Forward Deployed Engineer · LLM agents for regulated enterprise · Model talks, code decides**
 
-Software Development Engineer II at Sapiens, Bengaluru. For 4+ years I've built enterprise Life & Pension insurance systems in Java and Spring Boot, and led production go-lives for 2 global B2B insurance clients (2024 WOW Award). Now I build applied-AI systems (agents and retrieval) and am completing IIT Roorkee's PGP in Forward Deployed Engineering & Applied AI Solutions.
+I put LLM agents into systems where a wrong answer costs money: insurance cores, payments, scarce capacity.
+
+For 4.5 years at Sapiens (Bengaluru) I've built and run **Life & Pension insurance platforms** in Java and Spring Boot. I **led production go-lives for 2 global insurers** (2024 WOW Award), integrated 15+ APIs across Billing, Collections and Payments, and triaged production incidents against client SLAs. I'm completing IIT Roorkee's PG program in Forward Deployed AI Engineering.
+
+## How I build: deterministic boundaries
+
+- **The model handles language; code owns decisions.** In [SetuHaul](https://github.com/Amankumar1456/SetuHaul), the LLM talks to drivers, but every dock-slot allocation comes from deterministic code behind atomic Redis holds.
+- **Every claim is checked in code.** In [biomedical-hybrid-rag](https://github.com/Amankumar1456/biomedical-hybrid-rag), citations are validated against the retrieved set, and the system answers `INSUFFICIENT_EVIDENCE` rather than guessing.
+- **Humans confirm irreversible actions.** In [Spotigo](https://github.com/Amankumar1456/Spotigoo), agents can operate 10 tools, but nothing is submitted without explicit human confirmation.
 
 ## Featured work
 
@@ -10,7 +18,7 @@ Software Development Engineer II at Sapiens, Bengaluru. For 4+ years I've built 
 |---|---|---|
 | [**SetuHaul**](https://github.com/Amankumar1456/SetuHaul) | LangGraph agent (Llama 3.3 70B via OpenRouter) that rebooks delayed trucks into warehouse dock slots. The LLM converses; deterministic code allocates. Atomic Redis `SET NX EX` holds stop double-booking. | Concurrency tests written; end-to-end eval not yet measured |
 | [**biomedical-hybrid-rag**](https://github.com/Amankumar1456/biomedical-hybrid-rag) | Hybrid retrieval (BM25 + FAISS + reciprocal rank fusion) over 40K biomedical passages, with citations validated in code and a 100-query eval harness. | Eval re-run in progress after fixing an index-coverage bug |
-| [**Spotigoo**](https://github.com/Amankumar1456/Spotigoo) | WebMCP hackathon build: civic-issue reporting that AI agents can operate through 10 in-browser tools, with explicit human confirmation before anything is submitted. | Hackathon submission |
+| [**Spotigo**](https://github.com/Amankumar1456/Spotigoo) | WebMCP hackathon build: civic-issue reporting that AI agents can operate through 10 in-browser tools, with explicit human confirmation before anything is submitted. | Hackathon submission |
 
 ## Stack
 
@@ -19,7 +27,7 @@ Software Development Engineer II at Sapiens, Bengaluru. For 4+ years I've built 
   <img src="assets/skills-light.svg" alt="Java, Spring, Python, FastAPI, PostgreSQL, Redis, MongoDB, Kafka, Docker, AWS, Git, Node.js" height="48">
 </picture>
 
-**AI:** LangGraph · LangSmith · RAG · FAISS · BM25 · tool calling · evals (Recall@K, MRR, nDCG, RAGAS)
+**AI:** LangGraph · LangSmith · MCP · RAG · FAISS · BM25 · tool calling · evals (Recall@K, MRR, nDCG, RAGAS)
 
 ## Contact
 
