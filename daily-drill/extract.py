@@ -67,7 +67,16 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("refs", nargs="+")
     ap.add_argument("--words", type=int, default=900)
+    ap.add_argument("--record", action="store_true",
+                    help="fallback only: mark URLs you opened with WebFetch as opened, without fetching")
     a = ap.parse_args()
+    if a.record:
+        fetched = load(work("fetched.json"), {})
+        for u in a.refs:
+            fetched[norm_url(u)] = u
+        save(work("fetched.json"), fetched)
+        print(f"recorded {len(a.refs)}")
+        return
     cands = {c["id"]: c for c in load(work("candidates.json"), [])}
     fetched = load(work("fetched.json"), {})
     for ref in a.refs:

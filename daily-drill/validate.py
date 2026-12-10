@@ -99,14 +99,14 @@ def commit(b):
             u = (it.get("source") or {}).get("url")
             if u:
                 used["urls"][norm_url(u)] = d
-    old = (date.fromisoformat(d) - timedelta(days=60)).isoformat()
+    old = (date.fromisoformat(d) - timedelta(days=7)).isoformat()
     used["urls"] = {u: x for u, x in used["urls"].items() if x >= old}
     save(path("state", "used.json"), used)
     hist = load(path("state", "headlines.json"), [])
     hist = [h for h in hist if h["d"] != d] + [
         {"d": d, "h": it.get("headline") or it.get("q", "")[:80]}
         for it in b["sessions"]["morning"]["items"] if it.get("type") in ("read", "explain")]
-    save(path("state", "headlines.json"), hist[-60:])
+    save(path("state", "headlines.json"), hist[-30:])
     if "afternoon" in b["sessions"]:  # lite days do not consume evergreen topics
         save(path("state", "rotation.json"), topics.advance(d, topics.picks(d)))
 
